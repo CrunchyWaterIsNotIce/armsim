@@ -1,0 +1,5 @@
+// Example program — replace with a test program from your Verilog project.
+// MOVZ X1, #5 ; MOVZ X2, #7 ; ADD X3, X1, X2
+D28000A1
+D28000E2
+8B020023
